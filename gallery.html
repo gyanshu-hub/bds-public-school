@@ -1,0 +1,270 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gallery â€“ B.D.S. Public School, Madarpur, Siwan, Bihar</title>
+<meta name="description" content="Gallery of B.D.S. Public School â€“ campus life, BDS Cricket Academy, school events, Earth Day celebrations, and cultural activities at Siwan's premier CBSE school."/>
+<link rel="icon" type="image/jpeg" href="assets/logo/bds-logo.jpg"/>
+<link rel="stylesheet" href="css/styles.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-content">
+      <div class="topbar-left">
+        <span class="topbar-item"><i class="fas fa-phone-alt"></i><a href="tel:+919955634347">+91 99556 34347</a></span>
+        <span class="topbar-item"><i class="fas fa-phone-alt"></i><a href="tel:+917247271212">+91 72472 71212</a></span>
+        <span class="topbar-item"><i class="fas fa-envelope"></i><a href="mailto:bdsprincipal@gmail.com">bdsprincipal@gmail.com</a></span>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-item"><i class="fas fa-award"></i>CBSE Affiliation No. 330548</span>
+        <a href="https://www.facebook.com/BDSPublicSchoolSiwan/" target="_blank" rel="noopener" class="topbar-item"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/bdspublicschoolsiwan/" target="_blank" rel="noopener" class="topbar-item"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.youtube.com/@BDSPublicSchoolSiwan" target="_blank" rel="noopener" class="topbar-item"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="header-main" id="mainHeader">
+  <div class="container">
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <a href="index.html" class="brand-link">
+        <img src="assets/logo/bds-logo.jpg" alt="BDS Public School Logo" class="brand-logo-img"/>
+        <div class="brand-text">
+          <span class="brand-title">B.D.S. Public School</span>
+          <span class="brand-sub">Madarpur, Siwan, Bihar</span>
+        </div>
+      </a>
+      <div class="header-cta-group">
+        <a href="tel:+919955634347" class="header-contact-pill">
+          <i class="fas fa-phone-alt"></i>
+          <span>+91 99556 34347</span>
+        </a>
+        <a href="admissions.html" class="btn btn-gold btn-sm">Enquire Now <i class="fas fa-arrow-right"></i></a>
+        <button class="nav-menu-trigger" id="navToggle" aria-label="Open Navigation Menu" aria-expanded="false">
+          <span class="menu-burger">
+            <span></span>
+            <span></span>
+          </span>
+          <span class="menu-label">Menu</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-drawer-overlay" id="drawerOverlay"></div>
+<div class="mobile-drawer" id="mobileDrawer">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+    <span style="font-weight:800;font-size:1.1rem;color:var(--brand-navy-dark);">Navigation</span>
+    <button id="drawerClose" style="background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--text-main);" aria-label="Close Menu"><i class="fas fa-times"></i></button>
+  </div>
+  <ul class="mobile-nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="academics.html">Academics</a></li>
+    <li><a href="facilities.html">Facilities</a></li>
+    <li><a href="teachers.html">Our Teachers</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="admissions.html">Admissions</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+  </ul>
+  <a href="admissions.html" class="btn btn-gold" style="width:100%;justify-content:center;margin-top:1rem;">Enquire for Admission</a>
+</div>
+
+<!-- PAGE HERO -->
+<div style="background:linear-gradient(135deg,var(--brand-navy-dark) 0%,#1E3A8A 100%);padding:4rem 0 3rem 0;position:relative;overflow:hidden;">
+  <div style="position:absolute;top:0;right:0;width:400px;height:400px;border-radius:50%;background:rgba(255,255,255,0.03);transform:translate(30%,-30%);"></div>
+  <div class="container" style="position:relative;">
+    <span class="badge" style="background:rgba(251,191,36,0.15);color:#FBBF24;border:1px solid rgba(251,191,36,0.3);margin-bottom:1.25rem;"><i class="fas fa-images"></i>Photo Gallery</span>
+    <h1 style="color:#FFFFFF;font-size:clamp(2rem,4vw,2.75rem);margin-bottom:0.75rem;">School Gallery</h1>
+    <p style="color:#CBD5E1;font-size:1.05rem;">Authentic photographs from B.D.S. Public School's campus, sports activities, events, and celebrations.</p>
+    <div style="display:flex;align-items:center;gap:0.5rem;margin-top:1.25rem;font-size:0.88rem;color:#94A3B8;">
+      <a href="index.html" style="color:#94A3B8;">Home</a>
+      <i class="fas fa-chevron-right" style="font-size:0.65rem;"></i>
+      <span style="color:#FBBF24;">Gallery</span>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY SECTION -->
+<section class="section bg-white">
+  <div class="container">
+    <!-- Filter Buttons -->
+    <div class="gallery-filters fade-in-up" role="group" aria-label="Gallery filters">
+      <button class="filter-btn active" data-filter="all">All Photos</button>
+      <button class="filter-btn" data-filter="sports">Sports & Cricket</button>
+      <button class="filter-btn" data-filter="events">Events & Celebrations</button>
+      <button class="filter-btn" data-filter="campus">Campus Life</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid" id="galleryGrid">
+
+      <div class="gallery-item fade-in-up" data-category="campus" tabindex="0" role="button" aria-label="B.D.S. Public School Campus Overview" data-index="0">
+        <img src="assets/gallery/campus-school-overview.jpg" alt="B.D.S. Public School Campus â€“ Best CBSE School in Siwan, Bihar" loading="lazy"/>
+        <div class="gallery-overlay">
+          <div class="gallery-tag">Campus</div>
+          <div class="gallery-caption">BDS Public School Campus, Siwan</div>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-in-up" data-category="sports" tabindex="0" role="button" aria-label="BDS Cricket Academy Training" data-index="1">
+        <img src="assets/gallery/cricket-academy-training.jpg" alt="BDS Cricket Academy training session, Madarpur Siwan Bihar" loading="lazy"/>
+        <div class="gallery-overlay">
+          <div class="gallery-tag">Sports</div>
+          <div class="gallery-caption">BDS Cricket Academy â€“ Training Session</div>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-in-up" data-category="events" tabindex="0" role="button" aria-label="BDS School Earth Day Celebration" data-index="2">
+        <img src="assets/gallery/earth-day-celebration.jpg" alt="BDS Public School Earth Day celebration" loading="lazy"/>
+        <div class="gallery-overlay">
+          <div class="gallery-tag">Events</div>
+          <div class="gallery-caption">Earth Day Celebration at BDS School</div>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-in-up" data-category="sports" tabindex="0" role="button" aria-label="BDS Cricket Tournament Match 2026" data-index="3">
+        <img src="assets/gallery/cricket-tournament-match.jpg" alt="BDS Cricket Tournament 2026 match in progress" loading="lazy"/>
+        <div class="gallery-overlay">
+          <div class="gallery-tag">Sports</div>
+          <div class="gallery-caption">BDS Cricket Tournament 2026</div>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-in-up" data-category="sports" tabindex="0" role="button" aria-label="BDS Cricket Tournament Ceremony 2026" data-index="4">
+        <img src="assets/gallery/cricket-tournament-ceremony.jpg" alt="BDS Cricket Tournament 2026 ceremony and prize distribution" loading="lazy"/>
+        <div class="gallery-overlay">
+          <div class="gallery-tag">Sports</div>
+          <div class="gallery-caption">Cricket Tournament Ceremony & Prize Distribution</div>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-in-up" data-category="events" tabindex="0" role="button" aria-label="BDS School Annual Event" data-index="5">
+        <img src="assets/gallery/school-event-annual.jpg" alt="B.D.S. Public School annual event and celebration" loading="lazy"/>
+        <div class="gallery-overlay">
+          <div class="gallery-tag">Events</div>
+          <div class="gallery-caption">Annual School Event & Programme</div>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-in-up" data-category="campus" tabindex="0" role="button" aria-label="Campus Activity â€“ BDS Students" data-index="6">
+        <img src="assets/gallery/campus-activity-students.jpg" alt="B.D.S. Public School students in campus activities" loading="lazy"/>
+        <div class="gallery-overlay">
+          <div class="gallery-tag">Campus</div>
+          <div class="gallery-caption">Campus Life & Student Activities</div>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-in-up" data-category="events" tabindex="0" role="button" aria-label="BDS Cultural Programme" data-index="7">
+        <img src="assets/gallery/cultural-program-students.jpg" alt="B.D.S. Public School cultural programme performance" loading="lazy"/>
+        <div class="gallery-overlay">
+          <div class="gallery-tag">Events</div>
+          <div class="gallery-caption">Cultural Programme â€“ BDS School</div>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-in-up" data-category="campus" tabindex="0" role="button" aria-label="BDS School Academic Assembly" data-index="8">
+        <img src="assets/gallery/academic-assembly-session.jpg" alt="B.D.S. Public School academic assembly session" loading="lazy"/>
+        <div class="gallery-overlay">
+          <div class="gallery-tag">Campus</div>
+          <div class="gallery-caption">Academic Assembly & School Session</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- More photos note -->
+    <div style="text-align:center;margin-top:3rem;padding:2rem;background:var(--bg-soft);border-radius:var(--radius-md);border:1px dashed var(--border-light);" class="fade-in-up">
+      <i class="fas fa-instagram" style="font-size:2rem;color:#E4405F;margin-bottom:1rem;display:block;"></i>
+      <h4 style="margin-bottom:0.5rem;">More Photographs on Instagram</h4>
+      <p style="color:var(--text-secondary);margin-bottom:1.25rem;">Follow B.D.S. Public School's official Instagram for the latest photographs, Reels, events, and campus moments.</p>
+      <a href="https://www.instagram.com/bdspublicschoolsiwan/" target="_blank" rel="noopener" class="btn btn-primary"><i class="fab fa-instagram"></i>Follow on Instagram</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- LIGHTBOX MODAL -->
+<div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Image Viewer">
+  <div class="lightbox-content-box">
+    <button class="lightbox-close-btn" id="lightboxClose" aria-label="Close image viewer"><i class="fas fa-times"></i></button>
+    <button class="lightbox-nav-btn prev" id="lightboxPrev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+    <div class="lightbox-img-wrap">
+      <img class="lightbox-img" id="lightboxImg" src="" alt=""/>
+    </div>
+    <div class="lightbox-caption-box" id="lightboxCaption"></div>
+    <button class="lightbox-nav-btn next" id="lightboxNext" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+  </div>
+</div>
+
+<section style="background:linear-gradient(135deg,var(--brand-navy-dark) 0%,#1E3A8A 100%);padding:4rem 0;">
+  <div class="container" style="text-align:center;">
+    <h2 style="color:#fff;margin-bottom:1rem;">Visit Our School</h2>
+    <p style="color:#CBD5E1;max-width:580px;margin:0 auto 2rem auto;">See B.D.S. Public School in person. We welcome parents and students to visit our campus and experience the learning environment firsthand.</p>
+    <div style="display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-gold btn-lg"><i class="fas fa-map-marker-alt"></i>Visit Us</a>
+      <a href="admissions.html" class="btn btn-outline-white btn-lg"><i class="fas fa-user-plus"></i>Enquire for Admission</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer-main">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:0.85rem;margin-bottom:1.25rem;">
+          <img src="assets/logo/bds-logo.jpg" alt="BDS Public School Logo" style="width:52px;height:52px;border-radius:50%;border:2px solid rgba(255,255,255,0.15);"/>
+          <div><div class="footer-brand-title">B.D.S. Public School</div><div class="footer-brand-sub">Madarpur Â· Siwan Â· Bihar</div></div>
+        </div>
+        <p class="footer-about-text">CBSE Affiliated, Madarpur, Siwan, Bihar. Est. 2011. Managed by Anup Sewa Trust.</p>
+        <div class="footer-social-links">
+          <a href="https://www.facebook.com/BDSPublicSchoolSiwan/" target="_blank" rel="noopener" class="footer-social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/bdspublicschoolsiwan/" target="_blank" rel="noopener" class="footer-social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@BDSPublicSchoolSiwan" target="_blank" rel="noopener" class="footer-social-btn"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right"></i>Home</a></li>
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i>About Us</a></li>
+          <li><a href="teachers.html"><i class="fas fa-chevron-right"></i>Our Teachers</a></li>
+          <li><a href="gallery.html"><i class="fas fa-chevron-right"></i>Gallery</a></li>
+          <li><a href="admissions.html"><i class="fas fa-chevron-right"></i>Admissions</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i>Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Gallery</div>
+        <ul class="footer-links">
+          <li><a href="gallery.html"><i class="fas fa-chevron-right"></i>All Photos</a></li>
+          <li><a href="gallery.html?filter=sports"><i class="fas fa-chevron-right"></i>Sports & Cricket</a></li>
+          <li><a href="gallery.html?filter=events"><i class="fas fa-chevron-right"></i>Events</a></li>
+          <li><a href="gallery.html?filter=campus"><i class="fas fa-chevron-right"></i>Campus Life</a></li>
+          <li><a href="https://www.instagram.com/bdspublicschoolsiwan/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i>Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Madarpur, Siwan, Bihar â€“ 841416</span></div>
+        <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><div><a href="tel:+919955634347">+91 99556 34347</a><br/><a href="tel:+917247271212">+91 72472 71212</a></div></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><a href="mailto:bdsprincipal@gmail.com">bdsprincipal@gmail.com</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 B.D.S. Public School. All Rights Reserved.</span>
+      <div style="display:flex;gap:1.5rem;"><a href="privacy.html">Privacy Policy</a><span style="color:rgba(255,255,255,0.2);">|</span><span>CBSE Affiliation No. 330548</span></div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+<script src="js/main.js"></script>
+</body>
+</html>
